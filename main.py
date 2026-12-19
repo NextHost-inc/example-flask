@@ -6,7 +6,7 @@ app = Flask(__name__)
 @app.get("/")
 def health():
     return jsonify({
-        "status": "ok uwu",
+        "status": "ok uwu 2",
         "timestamp": int(time.time())
     })
 
